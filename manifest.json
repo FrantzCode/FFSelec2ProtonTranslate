@@ -1,0 +1,49 @@
+{
+  "manifest_version": 2,
+  "name": "Sélection vers Proton Translate",
+  "version": "1.1.0",
+  "description": "Envoie le texte sélectionné dans Proton Translate, par clic droit ou raccourci clavier. Extension personnelle, non officielle.",
+
+  "browser_specific_settings": {
+    "gecko": {
+      "id": "{bb66af34-0256-45bf-bad2-b50a824d6857}",
+      "strict_min_version": "142.0",
+      "data_collection_permissions": {
+        "required": ["websiteContent"]
+      }
+    }
+  },
+
+  "icons": {
+    "48": "icone.svg",
+    "96": "icone.svg"
+  },
+
+  "permissions": ["menus", "activeTab"],
+
+  "background": {
+    "scripts": ["fond.js"]
+  },
+
+  "options_ui": {
+    "page": "preferences.html"
+  },
+
+  "content_scripts": [
+    {
+      "matches": ["https://translate.proton.me/*"],
+      "js": ["remplir.js"],
+      "run_at": "document_end"
+    }
+  ],
+
+  "commands": {
+    "traduire-selection": {
+      "suggested_key": {
+        "default": "Alt+Shift+P",
+        "mac": "Command+Shift+U"
+      },
+      "description": "Traduire la sélection avec Proton"
+    }
+  }
+}

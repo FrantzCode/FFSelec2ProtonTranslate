@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="utf-8" />
+    <title>Préférences : Sélection vers Proton Translate</title>
+    <link rel="stylesheet" href="preferences.css" />
+  </head>
+  <body>
+    <h1 id="titre">Raccourci clavier</h1>
+    <p id="aide">Clique sur le raccourci, puis appuie sur la combinaison que tu veux. Échap pour annuler.</p>
+
+    <button id="saisie" type="button" aria-labelledby="titre saisie" aria-describedby="aide"></button>
+
+    <div class="actions">
+      <button id="defaut" type="button">Remettre par défaut</button>
+      <button id="aucun" type="button">Ne pas utiliser de raccourci</button>
+    </div>
+
+    <p id="etat" role="status"></p>
+
+    <script src="preferences.js"></script>
+  </body>
+</html>

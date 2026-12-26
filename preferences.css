@@ -1,0 +1,91 @@
+:root {
+  color-scheme: light dark;
+  --texte: light-dark(#15141a, #fbfbfe);
+  --discret: light-dark(#5b5b66, #bfbfc9);
+  --bord: light-dark(#8f8f9d, #8f8f9d);
+  --fond-champ: light-dark(#ffffff, #2b2a33);
+  --accent: light-dark(#0f766e, #5eead4);
+  --erreur: light-dark(#b3132f, #ff9aa2);
+}
+
+body {
+  margin: 0;
+  padding: 8px 4px 16px;
+  max-width: 34rem;
+  font: 15px/1.5 system-ui, sans-serif;
+  color: var(--texte);
+}
+
+h1 {
+  margin: 0 0 4px;
+  font-size: 17px;
+  font-weight: 600;
+}
+
+p {
+  margin: 0;
+}
+
+#aide {
+  color: var(--discret);
+}
+
+button {
+  font: inherit;
+  color: inherit;
+  cursor: pointer;
+}
+
+button:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+
+#saisie {
+  display: block;
+  box-sizing: border-box;
+  width: 100%;
+  min-height: 56px;
+  margin: 14px 0 10px;
+  padding: 8px 16px;
+  border: 1px solid var(--bord);
+  border-radius: 8px;
+  background: var(--fond-champ);
+  font-size: 20px;
+  font-weight: 600;
+}
+
+#saisie.ecoute {
+  border: 2px solid var(--accent);
+  padding: 7px 15px;
+  font-size: 16px;
+  font-weight: 400;
+}
+
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 20px;
+}
+
+.actions button {
+  padding: 4px 0;
+  border: 0;
+  background: none;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+#etat {
+  min-height: 3em;
+  margin-top: 12px;
+}
+
+#etat.ok {
+  color: var(--accent);
+  font-weight: 600;
+}
+
+#etat.erreur {
+  color: var(--erreur);
+}
